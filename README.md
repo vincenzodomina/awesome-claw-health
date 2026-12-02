@@ -40,6 +40,8 @@ This list is intentionally broad around:
 - [huifer/WellAlly-health](https://github.com/huifer/WellAlly-health) `⌚` - Claude-based healthcare assistant for symptom tracking, medication management, and medical-record workflows.
 - [Health Accountability Agent](https://www.foxessellfaster.com/blog/openclaw-use-cases-directory) `🦖⌚` - OpenClaw use case focused on sleep, meals, and work-hour accountability for personal wellness.
 
+- [Telo Health by BlynkAI](https://telo.blynkai.app/) `⌚` - iPhone app and hosted MCP connector that let Codex users query synced Apple Health sleep, workouts, and readiness data after OAuth authorization.
+
 ## Wearables and On-Device Agents
 
 - [OwlAIProject/Owl](https://github.com/OwlAIProject/Owl) `⌚` - Personal wearable AI that runs locally.
