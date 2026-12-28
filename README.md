@@ -39,6 +39,7 @@ This list is intentionally broad around:
 - [mrmujo/health_assistant](https://github.com/mrmujo/health_assistant) `⌚` - Personal health assistant centered on wearable data, health logging, and AI-assisted analysis.
 - [huifer/WellAlly-health](https://github.com/huifer/WellAlly-health) `⌚` - Claude-based healthcare assistant for symptom tracking, medication management, and medical-record workflows.
 - [Health Accountability Agent](https://www.foxessellfaster.com/blog/openclaw-use-cases-directory) `🦖⌚` - OpenClaw use case focused on sleep, meals, and work-hour accountability for personal wellness.
+- [AI Health Export](https://apps.apple.com/us/app/ai-health-export/id6754156359) `⌚💵` - Export Apple Health data to CSV on iPhone and iPad for personal analysis, with optional Gemini-backed chat for exploring your own trends.
 
 ## Wearables and On-Device Agents
 
